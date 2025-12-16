@@ -1,5 +1,3 @@
-import React from "react";
-
 type SDKItem = {
   label: string;
   href: string;

@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  border: none;
+  outline: none;
+}
+
+@utility container {
+  width: 100%;
+  max-width: 1100px;
+}
+
+@utility section-gray {
+  background: rgb(248, 244, 242);
+}
